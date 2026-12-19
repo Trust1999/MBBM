@@ -11,5 +11,5 @@ members = [
 ]
 
 [workspace.dependencies]
-uuid = { version = "1", features = ["v4", "serde"] }
+uuid = { version = "1.29.3", features = ["v4"] }
 serde = { version = "1", features = ["derive"] }
