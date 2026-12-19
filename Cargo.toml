@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "crates/app",
+    "crates/ui",
+    "crates/core",
+    "crates/database",
+    "crates/sync",
+    "crates/shared",
+]
+
+[workspace.dependencies]
+uuid = { version = "1", features = ["v4", "serde"] }
+serde = { version = "1", features = ["derive"] }
