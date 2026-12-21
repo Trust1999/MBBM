@@ -1,3 +1,3 @@
-pub mod nachname;
-pub mod vorname;
-pub mod datum;
+pub mod nachname_data;
+pub mod vorname_data;
+pub mod datum_data;
