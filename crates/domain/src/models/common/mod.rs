@@ -1,4 +1,6 @@
 pub mod nachname;
 pub mod vorname;
 pub mod datum;
-mod meta;
+pub mod meta;
+pub mod email;
+pub mod geschlecht;
