@@ -1,11 +1,11 @@
 use crate::models::media::common::ersteller_data::ErstellerIdData;
 use crate::models::media::game::game_genre_data::{GameGenreData, SubGameGenreData};
 
-pub struct GameIdData{
+pub struct GameIdData {
     game_id: uuid::Uuid,
 }
 
-pub struct GameData{
+pub struct GameData {
     game_id: Option<GameIdData>,
     director: Option<ErstellerIdData>,
     game_genres: Option<Vec<GameGenreData>>,

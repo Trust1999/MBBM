@@ -6,7 +6,7 @@ use crate::models::media::common::status_record::StatusRecord;
 use crate::models::media::welt::welt_record::WeltIdRecord;
 use crate::models::user::user_record::UserIdRecord;
 
-pub struct MediaIdRecord{
+pub struct MediaIdRecord {
     media_id: uuid::Uuid,
 }
 
@@ -26,6 +26,5 @@ pub struct MediaRecord {
     bewertung: Option<BewertungRecord>,
     quelle: Option<String>,
     verwand: Option<Vec<MediaIdRecord>>,
-    welt: Option<Vec<WeltIdRecord>>
-
+    welt: Option<Vec<WeltIdRecord>>,
 }

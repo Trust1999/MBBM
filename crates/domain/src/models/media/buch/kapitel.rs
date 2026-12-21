@@ -1,8 +1,8 @@
-struct KapitelId{
+struct KapitelId {
     kapitel: uuid::Uuid,
 }
 
-pub struct Kapitel{
+pub struct Kapitel {
     id: KapitelId,
     kapitel_nummer: Option<usize>,
     name: Option<String>,

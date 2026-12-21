@@ -3,5 +3,5 @@ pub enum BewertungRecord {
     Zwei,
     Drei,
     Vier,
-    Fuenf
+    Fuenf,
 }

@@ -6,7 +6,7 @@ use crate::models::media::common::status::Status;
 use crate::models::media::welt::welt::WeltId;
 use crate::models::user::user::UserId;
 
-pub struct MediaId{
+pub struct MediaId {
     media_id: uuid::Uuid,
 }
 

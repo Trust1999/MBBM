@@ -10,7 +10,7 @@ pub enum GenreRecord {
     Historisch,
     Entwicklung,
     Documentation,
-    Wissenschaftliches
+    Wissenschaftliches,
 }
 
 pub enum SubGenreRecord {
@@ -105,11 +105,12 @@ pub enum SubGenreRecord {
     Erziehung,
 }
 
-pub enum TagsRecord{
+pub enum TagsRecord {
     Action,
     Adult,
     Adventure,
-    Drama,Ecchi,
+    Drama,
+    Ecchi,
     Game,
     GenderBender,
     Harem,
@@ -153,7 +154,8 @@ pub enum TagsRecord{
     AdaptedtoVisualNovel,
     AdoptedChildren,
     AdoptedProtagonist,
-    Adultery,Adventurers,
+    Adultery,
+    Adventurers,
     Affair,
     AgainsttheGods,
     AgeProgression,
@@ -1048,5 +1050,5 @@ pub enum TagsRecord{
     YoungerBrothers,
     YoungerLoveInterests,
     YoungerSisters,
-    Zombies
+    Zombies,
 }

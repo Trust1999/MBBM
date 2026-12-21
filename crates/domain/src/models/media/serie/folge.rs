@@ -1,8 +1,8 @@
-struct FolgenId{
+struct FolgenId {
     kapitel: uuid::Uuid,
 }
 
-pub struct Folge{
+pub struct Folge {
     id: FolgenId,
     folgen_nummer: Option<usize>,
     name: Option<String>,

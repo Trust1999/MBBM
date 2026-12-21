@@ -1,5 +1,5 @@
-pub enum GeschlechtData{
+pub enum GeschlechtData {
     Maennlich,
     Weiblich,
-    Diverse
+    Diverse,
 }

@@ -5,11 +5,11 @@ use crate::models::media::common::email_data::EmailData;
 use crate::models::media::common::geschlecht_data::GeschlechtData;
 use crate::models::user::username_data::UserNameData;
 
-pub struct UserIdData{
+pub struct UserIdData {
     user_id: uuid::Uuid,
 }
 
-pub struct UserData{
+pub struct UserData {
     user_id: Option<UserIdData>,
     username: Option<UserNameData>,
     vorname: Option<VornameData>,

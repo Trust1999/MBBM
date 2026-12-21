@@ -1,3 +1,3 @@
-pub struct UserName{
+pub struct UserName {
     user_name: String,
 }

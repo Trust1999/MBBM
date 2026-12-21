@@ -5,11 +5,11 @@ use crate::models::common::nachname_record::NachnameRecord;
 use crate::models::common::vorname_record::VornameRecord;
 use crate::models::user::username_record::UserNameRecord;
 
-pub struct UserIdRecord{
+pub struct UserIdRecord {
     user_id: uuid::Uuid,
 }
 
-pub struct User{
+pub struct User {
     user_id: UserIdRecord,
     username: UserNameRecord,
     vorname: VornameRecord,

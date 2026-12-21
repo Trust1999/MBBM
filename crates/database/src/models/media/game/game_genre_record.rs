@@ -1,4 +1,4 @@
-pub enum GameGenreRecord{
+pub enum GameGenreRecord {
     Action,
     ActionAdventure,
     Adventure,
@@ -9,10 +9,10 @@ pub enum GameGenreRecord{
     Sports,
     MMO,
     Sandbox,
-    OpenWorld
+    OpenWorld,
 }
 
-pub enum SubGameGenreRecord{
+pub enum SubGameGenreRecord {
     //Action
     Platformer,
     FirstPersonShooters,
@@ -78,5 +78,5 @@ pub enum SubGameGenreRecord{
 
     //Sports
     Racing,
-    SportsGame
+    SportsGame,
 }

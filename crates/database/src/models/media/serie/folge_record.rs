@@ -1,4 +1,4 @@
-struct FolgenIdRecord{
+struct FolgenIdRecord {
     kapitel: uuid::Uuid,
 }
 

@@ -1,4 +1,4 @@
-pub enum GameGenreData{
+pub enum GameGenreData {
     Action,
     ActionAdventure,
     Adventure,
@@ -9,10 +9,10 @@ pub enum GameGenreData{
     Sports,
     MMO,
     Sandbox,
-    OpenWorld
+    OpenWorld,
 }
 
-pub enum SubGameGenreData{
+pub enum SubGameGenreData {
     //Action
     Platformer,
     FirstPersonShooters,
@@ -78,5 +78,5 @@ pub enum SubGameGenreData{
 
     //Sports
     Racing,
-    SportsGame
+    SportsGame,
 }

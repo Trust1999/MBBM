@@ -1,6 +1,6 @@
 use jiff::Timestamp;
 
-pub struct Meta{
+pub struct Meta {
     erstelldatum: Timestamp,
     updatedatum: Timestamp,
 }

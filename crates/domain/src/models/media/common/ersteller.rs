@@ -5,8 +5,7 @@ pub struct ErstellerId {
     ersteller_id: uuid::Uuid,
 }
 
-
-struct Ersteller{
+struct Ersteller {
     ersteller_id: ErstellerId,
     vorname: Option<Vorname>,
     nachname: Option<Nachname>,

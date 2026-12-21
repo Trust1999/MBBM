@@ -3,5 +3,5 @@ pub enum BewertungData {
     Zwei,
     Drei,
     Vier,
-    Fuenf
+    Fuenf,
 }

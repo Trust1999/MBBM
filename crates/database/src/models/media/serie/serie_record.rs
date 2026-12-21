@@ -1,11 +1,11 @@
 use crate::models::media::common::ersteller_record::ErstellerIdRecord;
 use crate::models::media::serie::folge_record::FolgeRecord;
 
-pub struct SerieIdRecord{
+pub struct SerieIdRecord {
     serie_id: uuid::Uuid,
 }
 
-pub struct SerieRecord{
+pub struct SerieRecord {
     serie_id: SerieIdRecord,
     director: Option<ErstellerIdRecord>,
     staffel: Option<usize>,

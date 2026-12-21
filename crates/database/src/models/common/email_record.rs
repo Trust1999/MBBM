@@ -1,3 +1,3 @@
-pub struct EmailRecord{
+pub struct EmailRecord {
     email: String,
 }

@@ -1,5 +1,5 @@
 use jiff::Timestamp;
 
-pub struct DatumData{
+pub struct DatumData {
     datum: Timestamp,
 }

@@ -1,5 +1,5 @@
-pub enum GeschlechtRecord{
+pub enum GeschlechtRecord {
     Maennlich,
     Weiblich,
-    Diverse
+    Diverse,
 }

@@ -10,7 +10,7 @@ pub enum GenreData {
     Historisch,
     Entwicklung,
     Documentation,
-    Wissenschaftliches
+    Wissenschaftliches,
 }
 
 pub enum SubGenreData {
@@ -105,11 +105,12 @@ pub enum SubGenreData {
     Erziehung,
 }
 
-pub enum TagsData{
+pub enum TagsData {
     Action,
     Adult,
     Adventure,
-    Drama,Ecchi,
+    Drama,
+    Ecchi,
     Game,
     GenderBender,
     Harem,
@@ -153,7 +154,8 @@ pub enum TagsData{
     AdaptedtoVisualNovel,
     AdoptedChildren,
     AdoptedProtagonist,
-    Adultery,Adventurers,
+    Adultery,
+    Adventurers,
     Affair,
     AgainsttheGods,
     AgeProgression,
@@ -1048,5 +1050,5 @@ pub enum TagsData{
     YoungerBrothers,
     YoungerLoveInterests,
     YoungerSisters,
-    Zombies
+    Zombies,
 }

@@ -1,3 +1,1 @@
-pub struct CoverBild{
-
-}
+pub struct CoverBild {}

@@ -1,10 +1,10 @@
 use crate::models::media::common::ersteller::ErstellerId;
 
-pub struct FilmId{
+pub struct FilmId {
     film_id: uuid::Uuid,
 }
 
-pub struct Film{
+pub struct Film {
     film_id: FilmId,
     director: Option<ErstellerId>,
     teil: Option<usize>,

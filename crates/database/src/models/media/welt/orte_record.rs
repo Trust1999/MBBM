@@ -1,7 +1,7 @@
-pub struct OrtIdRecord{
+pub struct OrtIdRecord {
     ort_id: uuid::Uuid,
 }
 
-pub struct OrtRecord{
+pub struct OrtRecord {
     ort_id: OrtIdRecord,
 }
